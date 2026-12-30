@@ -1,0 +1,22 @@
+﻿# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Visual Studio & IDE files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Local MCP config and plugin binaries
+.mcp.json
+Plugins/UnrealMCP/
+.vsconfig
