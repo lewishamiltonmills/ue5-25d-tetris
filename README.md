@@ -1,5 +1,7 @@
 # 2.5D Tetris Prototype (`TetrisCO6015`)
 
+![2.5D Tetris Prototype Preview](https://lewishamiltonmills.github.io/assets/tetris.png)
+
 A 2.5D Tetris prototype built in **Unreal Engine 5.7 (C++)**, implementing the 10×22 logical board grid, Super Rotation System (SRS) with official wall-kick tables, 7-bag randomizer, translucent ghost landing preview, 3D world-space Hold/Next previews, Guideline scoring, and DAS/ARR keyboard controls entirely in C++.
 
 ## Key Systems Implemented
